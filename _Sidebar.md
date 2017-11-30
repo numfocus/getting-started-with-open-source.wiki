@@ -1,1 +1,1 @@
-## [Contribution](./CONTRIBUTING)
+## [Contribution](./getting-started-with-open-source/CONTRIBUTING)
