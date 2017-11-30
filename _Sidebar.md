@@ -1,1 +1,1 @@
-## [Contribution](./numfocus/getting-started-with-open-source/blob/master/CONTRIBUTING)
+## [Contribution](numfocus/getting-started-with-open-source/blob/master/CONTRIBUTING.md)
