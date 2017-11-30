@@ -1,1 +1,1 @@
-## [Contribution](./CONTRIBUTING.md)
+## [Contribution](./CONTRIBUTING)
