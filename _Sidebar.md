@@ -1,3 +1,3 @@
 ## [Overview]()
 ## [What is Open Source?]()
-## [Contribution](./CONTRIBUTING)
+## [Contribution](.wiki/CONTRIBUTION.md)
